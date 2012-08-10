@@ -1,0 +1,1 @@
+Welcome to the jackson-module-hibernate wiki!
