@@ -8,8 +8,8 @@ The main deliverables of the project are jars that contains extension to [[Jacks
 
 Javadocs:
 
-* Hibernate3 module [[2.0.x | http://FasterXML.github.com/jackson-datatype-hibernate3/javadoc/2.0.5/]]
-* Hibernate4 module [[2.0.x | http://FasterXML.github.com/jackson-datatype-hibernate4/javadoc/2.0.5/]]
+* Hibernate3 module [[2.0.x | http://FasterXML.github.com/jackson-datatype-hibernate3/javadoc/h3-2.0.5/]]
+* Hibernate4 module [[2.0.x | http://FasterXML.github.com/jackson-datatype-hibernate4/javadoc/h4-2.0.5/]]
 
 ## Downloads:
 
