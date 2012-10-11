@@ -10,9 +10,9 @@ The main deliverables of the project are jars that contains extension to [[Jacks
 
 Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
 
-## Documentation:
+## Documentation
 
-Javadocs
+### Javadocs
 
 * 2.1
  * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.0.5/]]
@@ -25,7 +25,7 @@ Javadocs
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.1.0
+* 2.1.0 (08-Oct-2012)
  * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.1.0/jackson-datatype-hibernate3-2.1.0.jar]]
  * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.1.0/jackson-datatype-hibernate4-2.1.0.jar]]
 * 2.0.5
