@@ -25,5 +25,9 @@ Javadocs
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* Hibernate3 module, 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.0.5/jackson-datatype-hibernate3-2.0.5.jar]]
-* Hibernate4 module, 2.0.5: [[jar | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.0.5/jackson-datatype-hibernate4-2.0.5.jar]]
+* 2.1.0
+ * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.1.0/jackson-datatype-hibernate3-2.1.0.jar]]
+ * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.1.0/jackson-datatype-hibernate4-2.1.0.jar]]
+* 2.0.5
+ * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.0.5/jackson-datatype-hibernate3-2.0.5.jar]]
+ * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.0.5/jackson-datatype-hibernate4-2.0.5.jar]]
