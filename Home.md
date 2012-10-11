@@ -6,14 +6,22 @@ Unlike with most projects, there are actually two artifacts: one to use with Hib
 
 The main deliverables of the project are jars that contains extension to [[Jackson | http://wiki.fasterxml.com/JacksonHome]] JSON library, to extend it so that it can convert between Hibernate POJOs and JSON.
 
+## License
+
+Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
 ## Documentation:
 
-Javadocs:
+Javadocs
 
-* Hibernate3 module [[2.0.x | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.0.5/]]
-* Hibernate4 module [[2.0.x | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.0.5/]]
+* 2.1
+ * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.0.5/]]
+ * [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.0.5/]]
+* 2.0
+ * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.0.5/]]
+ * [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.0.5/]]
 
-## Downloads:
+## Downloads
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
