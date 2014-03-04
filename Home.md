@@ -27,12 +27,11 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 Note: only needed if using a build system that requires local jars; otherwise you can just use Maven repository.
 
-* 2.2.0 (23-Apr-2013)
- * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.2.0/jackson-datatype-hibernate3-2.2.0.jar]]
- * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.2.0/jackson-datatype-hibernate4-2.2.0.jar]]
+* 2.3.2 (01-Mar-2014)
+    * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.3.2/jackson-datatype-hibernate3-2.3.2.jar]] /  [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.3.2/jackson-datatype-hibernate4-2.3.2.jar]]
+* 2.2.3 (23-Aug-2013)
+    * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.2.3/jackson-datatype-hibernate3-2.2.3.jar]] /  [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.2.3/jackson-datatype-hibernate4-2.2.3.jar]]
 * 2.1.2 (08-Dec-2012)
- * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.1.2/jackson-datatype-hibernate3-2.1.2.jar]]
- * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.1.2/jackson-datatype-hibernate4-2.1.2.jar]]
+    * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.1.2/jackson-datatype-hibernate3-2.1.2.jar]] / [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.1.2/jackson-datatype-hibernate4-2.1.2.jar]]
 * 2.0.5
- * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.0.5/jackson-datatype-hibernate3-2.0.5.jar]]
- * [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.0.5/jackson-datatype-hibernate4-2.0.5.jar]]
+    * [[Hibernate3 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate3/2.0.5/jackson-datatype-hibernate3-2.0.5.jar]] / [[Hibernate4 | http://repo2.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.0.5/jackson-datatype-hibernate4-2.0.5.jar]]
