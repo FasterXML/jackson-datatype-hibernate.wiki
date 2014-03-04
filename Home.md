@@ -15,13 +15,13 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 ### Javadocs
 
 * 2.3
-    * [[Hibernate3 | ../../../../javadoc/h3-2.3.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.3.0/]]
+    * [[Hibernate3 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3-2.3.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4-2.3.0/]]
 * 2.2
-    * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.2.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.2.0/]]
+    * [[Hibernate3 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3-2.2.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4-2.2.0/]]
 * 2.1
-    * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.1.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.1.0/]]
+    * [[Hibernate3 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3-2.1.0/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4-2.1.0/]]
 * 2.0
-    * [[Hibernate3 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h3-2.0.5/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-module-hibernate/javadoc/h4-2.0.5/]]
+    * [[Hibernate3 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3-2.0.5/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4-2.0.5/]]
 
 ## Downloads
 
