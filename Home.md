@@ -4,7 +4,7 @@ Module supports datatypes of Hibernate versions 3.x and 4.x; as well as some of 
 Unlike with most projects, there are actually two artifacts: one to use with Hibernate 3.x, and the other with Hibernate 4.x.
 
 The main deliverables of the project are jars that contains extension to [Jackson](../../../jackson)
-data processing library, to extend it so that it can convert between Hibernate POJOs and JSON (and other supported data formats, such as [XML](../../../jackson-dataformat-xml).
+data processing library, to extend it so that it can convert between Hibernate POJOs and JSON (and other supported data formats, such as [XML](../../../jackson-dataformat-xml)).
 
 ## License
 
