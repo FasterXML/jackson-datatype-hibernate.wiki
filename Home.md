@@ -14,6 +14,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
+* 2.9
+    * [Hibernate3](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3/2.9/) / [Hibernate4](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4/2.9/) / [Hibernate5](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h5/2.9)
+* 2.8
+    * [Hibernate3](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3/2.8/) / [Hibernate4](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4/2.8/) / [Hibernate5](http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h5/2.8)
 * 2.4
     * [[Hibernate3 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h3-2.4/]] / [[Hibernate4 | http://FasterXML.github.com/jackson-datatype-hibernate/javadoc/h4-2.4/]]
 * 2.3
