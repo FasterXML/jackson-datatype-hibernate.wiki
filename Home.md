@@ -1,7 +1,5 @@
-This is the home page for "jackson-module-hibernate" project (although more correctly it should be "jackson-datatype-hibernate"; naming difference is for historical reasons).
-Module supports datatypes of Hibernate versions 3.x and 4.x; as well as some of associated behavior such as lazy-loading and detection of transiency (`@Transient` annotation).
-
-Unlike with most projects, there are actually two artifacts: one to use with Hibernate 3.x, and the other with Hibernate 4.x.
+This is the home page for "jackson-datatype-hibernate" project.
+Module supports datatypes of Hibernate versions 3.x, 4.x and 5.x; as well as some of associated behavior such as lazy-loading and detection of transiency (`@Transient` annotation).
 
 The main deliverables of the project are jars that contains extension to [Jackson](../../../jackson)
 data processing library, to extend it so that it can convert between Hibernate POJOs and JSON (and other supported data formats, such as [XML](../../../jackson-dataformat-xml)).
